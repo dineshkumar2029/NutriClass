@@ -295,6 +295,9 @@ streamlit run app/app.py
 
 ![Class Distribution](images/class_distribution.png)
 
+## Model Accuracy Comparison
+
+![Model Comparison](images/model_accuracy_comparison.png)
 
 # Future Improvements
 
